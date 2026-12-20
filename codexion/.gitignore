@@ -1,0 +1,12 @@
+# Build artefacts
+coders/obj/
+coders/codexion
+*.o
+*.d
+
+# Development-only folders (TESTER / REVIEWER / EVALUATOR output).
+# They are NOT pushed to Vogsphere: the Norm checks every .c in the repo (R-DLV-02),
+# and test .c files are not Norm-compliant. To version them, use a separate personal
+# remote/branch and remove these two lines there.
+coders/*/test/
+coders/*/report/
