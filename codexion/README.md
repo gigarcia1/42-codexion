@@ -1,7 +1,4 @@
-*This project has been created as part of the 42 curriculum by <login>.*
-
-<!-- Graded file (R-RDM-*). Replace <login>, keep the first line EXACTLY in this format.
-     Fill every section yourself: you must be able to defend every sentence. Delete these comments. -->
+*This project has been created as part of the 42 curriculum by gigarcia.*
 
 # Codexion
 
